@@ -1,6 +1,5 @@
 <h3 align="center">Hi 👋, I’m Mandeep, a data & Business analyst with a strong interest in data science and machine learning.</h3>
 <h3 align="center">Data & Business Analyst| Python | Machine Learning | SQL | Power BI|Tableau</h3>
-<img align="right" alt="Coding Animation" width="400" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif">
 
 - 💬 Ask me about **Python** & **SQL**
 - 💬 Ask me about **PowerBI** & **Data Analysis**
